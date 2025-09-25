@@ -1,0 +1,22 @@
+/* S */
+Default Subject
+/* Q0 */
+This is an example question.
+To test, type the answer and press ENTER.
+The answer is "answer".
+/* A */
+answer
+/* Q1 */
+This is an example flashcard.
+This is side one.
+Press ENTER to see side two.
+/* A */
+This is side two of the example flashcard.
+Press ENTER to move on.
+/* S */
+Default Subject 2
+/* Q0 */
+This is an example question for subject 2.
+The answer is "answer2".
+/* A */
+answer2
